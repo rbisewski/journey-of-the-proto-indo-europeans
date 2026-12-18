@@ -1,0 +1,55 @@
+:root {
+  /* Night-museum theme (SPEC §8): deep space, frosted-glass panels, gold leaf accents. */
+  --space: #04070f;
+  --ink: #ede7d9;
+  --muted: #a99f8c;
+  --faint: #7d7566;
+  --gold: #e3b964;
+  --gold-bright: #f6dc9c;
+  --gold-deep: #b98b35;
+  --on-gold: #1c1404;
+  --link: #f0cb7f;
+  --focus: #ffd166;
+
+  --glass: rgba(11, 16, 29, 0.74);
+  --glass-strong: rgba(9, 13, 24, 0.9);
+  --glass-soft: rgba(255, 255, 255, 0.045);
+  --glass-hover: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --hairline: rgba(227, 185, 100, 0.26);
+  --shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.75), 0 2px 8px rgba(0, 0, 0, 0.35);
+  --blur: blur(18px) saturate(140%);
+
+  --radius-lg: 18px;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', Palatino, Georgia, serif;
+  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Lineage palette (SPEC §8); chosen to stay distinguishable under deuteranopia/protanopia. */
+  --lineage-pre-pie: #b8ad94;
+  --lineage-proto-indo-anatolian: #e8a33d;
+  --lineage-anatolian: #c8553d;
+  --lineage-core-pie: #e9c46a;
+  --lineage-tocharian: #8e7cc3;
+  --lineage-italo-celtic: #5aa469;
+  --lineage-germanic: #2a9d8f;
+  --lineage-balto-slavic: #4f7cff;
+  --lineage-greek-armenian: #d16ba5;
+  --lineage-indo-iranian: #e76f51;
+  /* Historical states beyond the branch palette. */
+  --lineage-other-ie: #a9b46a;
+  --lineage-mixed-ie: #d9c59b;
+  --lineage-mixed: #c9a96e;
+  --lineage-non-ie: #8a92a3;
+  --lineage-unknown: #8a92a3;
+
+  /* Confidence chips: light tints with dark text keep ≥ 4.5:1 contrast on dark glass. */
+  --conf-high: #93d4a2;
+  --conf-medium: #e9c96e;
+  --conf-low: #f1a790;
+  --conf-contested: #c7b6f3;
+  --on-conf: #10140f;
+}

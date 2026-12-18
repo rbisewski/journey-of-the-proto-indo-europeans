@@ -1,0 +1,20 @@
+[
+  {
+    "id": "steppe-2025",
+    "name": { "en": "Steppe model (2025 consensus)" },
+    "description": { "en": "Proto-Indo-Anatolian among people of the Caucasus–Lower Volga cline, 4400–4000 BCE; core Indo-European spread by the Yamnaya from about 3300 BCE." },
+    "sources": ["R1", "R2"]
+  },
+  {
+    "id": "hybrid-2023",
+    "name": { "en": "Hybrid model (Heggarty et al. 2023)" },
+    "description": { "en": "The family begins to diverge about 8100 years ago immediately south of the Caucasus; one branch reaches the steppe about 7000 years ago and later spreads into Europe." },
+    "sources": ["R14"]
+  },
+  {
+    "id": "anatolian-farming",
+    "name": { "en": "Anatolian farming model" },
+    "description": { "en": "Indo-European spreads out of Anatolia with early farming, beginning about 7500–6000 BCE (8000–9500 years ago)." },
+    "sources": ["R15"]
+  }
+]

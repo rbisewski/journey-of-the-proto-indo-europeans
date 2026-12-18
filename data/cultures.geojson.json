@@ -1,0 +1,314 @@
+[
+  {
+    "id": "ehg-foragers",
+    "name": { "en": "Eastern hunter-gatherers (Volga–Urals)" },
+    "phaseIds": ["substrates"],
+    "start": -6000,
+    "end": -4500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -6000, "geometry": { "type": "Polygon", "coordinates": [[[38, 52], [44, 51.5], [52, 51.5], [58, 53], [60, 57], [56, 60], [46, 60.5], [38, 58], [36, 55], [38, 52]]] } }
+    ],
+    "lineage": "pre-pie",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R1", "R5"]
+  },
+  {
+    "id": "ukraine-neolithic-hg",
+    "name": { "en": "Dnipro valley hunter-gatherers (Ukraine Neolithic)" },
+    "phaseIds": ["substrates"],
+    "start": -6000,
+    "end": -4500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -6000, "geometry": { "type": "Polygon", "coordinates": [[[31, 46.5], [35, 46.3], [39, 47], [39.5, 49.5], [36, 51], [32, 50.5], [30.5, 48.5], [31, 46.5]]] } }
+    ],
+    "lineage": "pre-pie",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R2"]
+  },
+  {
+    "id": "caucasus-neolithic",
+    "name": { "en": "Caucasus Neolithic farmers (Aknashen-related)" },
+    "phaseIds": ["substrates"],
+    "start": -6000,
+    "end": -4500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -6000, "geometry": { "type": "Polygon", "coordinates": [[[40.5, 41.5], [41.5, 40.2], [44, 39.3], [46.5, 39], [48.5, 40.5], [46.5, 41.8], [43, 42.3], [40.5, 41.5]]] } }
+    ],
+    "lineage": "pre-pie",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R1"]
+  },
+  {
+    "id": "balkan-farmers",
+    "name": { "en": "Balkan farmers of Anatolian descent" },
+    "phaseIds": ["substrates"],
+    "start": -6000,
+    "end": -4500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -6000, "geometry": { "type": "Polygon", "coordinates": [[[19, 41], [24, 40.8], [28.5, 42], [29, 45], [27, 47.5], [23, 47.5], [19.5, 46], [18.5, 43.5], [19, 41]]] } }
+    ],
+    "lineage": "pre-pie",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R2", "R5"]
+  },
+  {
+    "id": "cucuteni-trypillia",
+    "name": { "en": "Cucuteni-Trypillia farmers" },
+    "phaseIds": ["substrates", "dnipro-cline"],
+    "start": -4800,
+    "end": -3000,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -4800, "geometry": { "type": "Polygon", "coordinates": [[[26, 47.5], [27.5, 46.9], [28.8, 47.1], [29.3, 48.4], [28.9, 49.6], [27.5, 49.8], [26.3, 49], [26, 47.5]]] } },
+      { "t": -4000, "geometry": { "type": "Polygon", "coordinates": [[[26, 47.5], [28, 46.6], [30.5, 47], [31.8, 48.6], [31.2, 50], [28.5, 50.3], [26.3, 49], [26, 47.5]]] } }
+    ],
+    "lineage": "pre-pie",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R2"]
+  },
+  {
+    "id": "clv-cline",
+    "name": { "en": "Caucasus–Lower Volga (CLV) cline" },
+    "phaseIds": ["clv-cline"],
+    "start": -5000,
+    "end": -3000,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -5000, "geometry": { "type": "Polygon", "coordinates": [[[39, 44.5], [41.5, 43.6], [45, 43.2], [47.5, 44], [48, 46.5], [47.5, 49.5], [46.5, 51.3], [44.5, 51], [43.5, 48.5], [41.5, 46.5], [39, 45.6], [39, 44.5]]] } }
+    ],
+    "lineage": "proto-indo-anatolian",
+    "confidence": { "migration": "high", "language": "medium" },
+    "sources": ["R1"]
+  },
+  {
+    "id": "volga-cline",
+    "name": { "en": "Volga cline (Ekaterinovka, Khvalynsk)" },
+    "phaseIds": ["clv-cline"],
+    "start": -5000,
+    "end": -4300,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -5000, "geometry": { "type": "Polygon", "coordinates": [[[46.5, 50.8], [48.5, 50.8], [50.5, 52.5], [51, 54], [49.5, 54.6], [47.8, 53.8], [46.8, 52.3], [46.5, 50.8]]] } }
+    ],
+    "lineage": "proto-indo-anatolian",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R1"]
+  },
+  {
+    "id": "serednii-stih",
+    "name": { "en": "Serednii Stih (Dnipro cline)" },
+    "phaseIds": ["dnipro-cline"],
+    "start": -4700,
+    "end": -3500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -4700, "geometry": { "type": "Polygon", "coordinates": [[[32.5, 46.6], [35.5, 46.5], [38.5, 47], [40, 48.2], [39.5, 50], [36.5, 50.6], [33.5, 50], [32.3, 48.5], [32.5, 46.6]]] } }
+    ],
+    "lineage": "core-pie",
+    "confidence": { "migration": "high", "language": "medium" },
+    "sources": ["R1", "R2"]
+  },
+  {
+    "id": "usatove",
+    "name": { "en": "Usatove culture" },
+    "phaseIds": ["dnipro-cline"],
+    "start": -3900,
+    "end": -3000,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -3900, "geometry": { "type": "Polygon", "coordinates": [[[28, 45.4], [30.8, 46], [31.3, 47.2], [29.8, 48], [28.2, 47.6], [27.6, 46.4], [28, 45.4]]] } }
+    ],
+    "lineage": "proto-indo-anatolian",
+    "confidence": { "migration": "medium", "language": "low" },
+    "sources": ["R2"]
+  },
+  {
+    "id": "yamnaya",
+    "name": { "en": "Yamnaya horizon" },
+    "phaseIds": ["yamnaya"],
+    "start": -3300,
+    "end": -2600,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -3300, "geometry": { "type": "Polygon", "coordinates": [[[33, 46.3], [37, 46.2], [41, 45.5], [45, 45.2], [48, 46.5], [50, 49], [51, 52], [48, 53], [44, 51.5], [40, 50.5], [35, 50], [32, 48.5], [33, 46.3]]] } },
+      { "t": -3000, "geometry": { "type": "Polygon", "coordinates": [[[19.5, 45.5], [25, 43.6], [30, 45], [38, 45], [45, 44.3], [51, 45.5], [58, 47.5], [61, 51.5], [55, 53.5], [45, 52.5], [35, 51], [22, 48.5], [19.5, 45.5]]] } }
+    ],
+    "lineage": "core-pie",
+    "confidence": { "migration": "high", "language": "high" },
+    "sources": ["R1", "R2"]
+  },
+  {
+    "id": "afanasievo",
+    "name": { "en": "Afanasievo culture" },
+    "phaseIds": ["afanasievo"],
+    "start": -3100,
+    "end": -2500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -3100, "geometry": { "type": "Polygon", "coordinates": [[[81, 49], [88, 48.5], [93, 50.5], [93.5, 55.5], [89, 56], [83, 53.5], [81, 49]]] } }
+    ],
+    "lineage": "tocharian",
+    "confidence": { "migration": "high", "language": "contested" },
+    "sources": ["R6"]
+  },
+  {
+    "id": "corded-ware",
+    "name": { "en": "Corded Ware horizon" },
+    "phaseIds": ["corded-ware"],
+    "start": -2900,
+    "end": -2300,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -2900, "geometry": { "type": "Polygon", "coordinates": [[[12, 50], [20, 49.5], [26, 50], [30, 52], [28, 55.5], [22, 56], [14, 55], [10, 53], [12, 50]]] } },
+      { "t": -2600, "geometry": { "type": "Polygon", "coordinates": [[[5, 49], [20, 47.5], [30, 49], [42, 54], [46, 57.5], [36, 59], [22, 60], [8, 57.5], [5, 49]]] } }
+    ],
+    "lineage": "core-pie",
+    "confidence": { "migration": "high", "language": "low" },
+    "sources": ["R5", "R23", "R24"]
+  },
+  {
+    "id": "mycenaean-greece",
+    "name": { "en": "Mycenaean Greece" },
+    "phaseIds": ["southern-arc"],
+    "start": -1650,
+    "end": -1150,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -1650, "geometry": { "type": "Polygon", "coordinates": [[[21, 36.5], [23.5, 36.3], [24.5, 38], [23.5, 40.5], [21, 40.5], [20.3, 38.5], [21, 36.5]]] } }
+    ],
+    "lineage": "greek-armenian",
+    "confidence": { "migration": "high", "language": "high" },
+    "sources": ["R12"]
+  },
+  {
+    "id": "bell-beaker",
+    "name": { "en": "Bell Beaker complex" },
+    "phaseIds": ["bell-beaker"],
+    "start": -2750,
+    "end": -1800,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -2750, "geometry": { "type": "Polygon", "coordinates": [[[-9, 37], [3, 39], [10, 44], [17, 46.5], [19, 50], [12, 54], [2, 56.5], [-6, 58], [-10, 52], [-9.5, 43], [-9, 37]]] } }
+    ],
+    "lineage": "italo-celtic",
+    "confidence": { "migration": "medium", "language": "low" },
+    "sources": ["R7"]
+  },
+  {
+    "id": "sintashta",
+    "name": { "en": "Sintashta culture" },
+    "phaseIds": ["sintashta-andronovo"],
+    "start": -2100,
+    "end": -1800,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -2100, "geometry": { "type": "Polygon", "coordinates": [[[57.5, 50.5], [62, 50.5], [63, 53], [60, 55], [57, 54], [56.5, 52], [57.5, 50.5]]] } }
+    ],
+    "lineage": "indo-iranian",
+    "confidence": { "migration": "high", "language": "medium" },
+    "sources": ["R6", "R9"]
+  },
+  {
+    "id": "andronovo",
+    "name": { "en": "Andronovo horizon" },
+    "phaseIds": ["sintashta-andronovo"],
+    "start": -1800,
+    "end": -1400,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -1800, "geometry": { "type": "Polygon", "coordinates": [[[53, 47], [63, 44], [73, 42], [82, 44], [88, 49], [85, 54], [75, 55], [62, 55.5], [55, 53], [53, 47]]] } }
+    ],
+    "lineage": "indo-iranian",
+    "confidence": { "migration": "high", "language": "medium" },
+    "sources": ["R6", "R8"]
+  },
+  {
+    "id": "steppe-ancestry-south-asia",
+    "name": { "en": "Steppe-related ancestry in northern South Asia" },
+    "phaseIds": ["indo-iranian-south"],
+    "start": -1800,
+    "end": -1000,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -1800, "geometry": { "type": "Polygon", "coordinates": [[[66, 26], [72, 24], [78, 27], [77, 32], [73, 35.5], [69, 35], [66, 31], [66, 26]]] } }
+    ],
+    "lineage": "indo-iranian",
+    "confidence": { "migration": "high", "language": "medium" },
+    "sources": ["R8"]
+  },
+  {
+    "id": "eastern-scandinavian-ba",
+    "name": { "en": "Eastern Scandinavian Bronze Age population" },
+    "phaseIds": ["germanic"],
+    "start": -2050,
+    "end": -500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -2050, "geometry": { "type": "Polygon", "coordinates": [[[15.5, 56.5], [18, 57], [19.5, 59.5], [18, 61], [16, 60.5], [15, 58.5], [15.5, 56.5]]] } },
+      { "t": -1550, "geometry": { "type": "Polygon", "coordinates": [[[8, 55], [15, 55.3], [19, 57.5], [21, 61], [17, 64], [9, 62], [8, 55]]] } }
+    ],
+    "lineage": "germanic",
+    "confidence": { "migration": "medium", "language": "medium" },
+    "sources": ["R16"]
+  },
+  {
+    "id": "knoviz-urnfield",
+    "name": { "en": "Knovíz–Urnfield populations" },
+    "phaseIds": ["celtic-italic"],
+    "start": -1300,
+    "end": -800,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -1300, "geometry": { "type": "Polygon", "coordinates": [[[10, 48], [16, 48.3], [17.5, 50], [15, 51.3], [11, 50.8], [9.5, 49.5], [10, 48]]] } }
+    ],
+    "lineage": "italo-celtic",
+    "confidence": { "migration": "high", "language": "medium" },
+    "sources": ["R17"]
+  },
+  {
+    "id": "hallstatt",
+    "name": { "en": "Hallstatt culture" },
+    "phaseIds": ["celtic-italic"],
+    "start": -800,
+    "end": -450,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -800, "geometry": { "type": "Polygon", "coordinates": [[[2, 46], [10, 45.8], [17, 46.5], [18, 48.8], [13, 50.5], [5, 49.5], [2, 47.5], [2, 46]]] } }
+    ],
+    "lineage": "italo-celtic",
+    "confidence": { "migration": "medium", "language": "medium" },
+    "sources": ["R17"]
+  },
+  {
+    "id": "hybrid-homeland-area",
+    "name": { "en": "Proposed homeland south of the Caucasus (hybrid model)" },
+    "phaseIds": ["hybrid-homeland", "hybrid-dispersals"],
+    "start": -6200,
+    "end": -4500,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -6200, "geometry": { "type": "Polygon", "coordinates": [[[41, 38.5], [46, 38], [48.5, 39.5], [47.5, 41.5], [43, 41.8], [40.5, 40.5], [41, 38.5]]] } }
+    ],
+    "lineage": "proto-indo-anatolian",
+    "confidence": { "migration": "contested", "language": "contested" },
+    "sources": ["R14"]
+  },
+  {
+    "id": "central-anatolian-neolithic",
+    "name": { "en": "Early farmers of central Anatolia (Anatolian model homeland)" },
+    "phaseIds": ["farming-origin", "farming-spread"],
+    "start": -7500,
+    "end": -6000,
+    "geometryStatus": "draft",
+    "keyframes": [
+      { "t": -7500, "geometry": { "type": "Polygon", "coordinates": [[[30, 37], [35, 36.8], [38, 38], [36.5, 40], [32, 40.3], [29.5, 39], [30, 37]]] } }
+    ],
+    "lineage": "proto-indo-anatolian",
+    "confidence": { "migration": "high", "language": "contested" },
+    "sources": ["R15", "R23"]
+  }
+]

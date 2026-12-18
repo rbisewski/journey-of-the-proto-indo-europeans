@@ -1,0 +1,770 @@
+[
+  {
+    "id": "substrates",
+    "order": 0,
+    "start": -6000,
+    "end": -4500,
+    "title": { "en": "Before Indo-European: the ancestral populations" },
+    "summary": { "en": "Long before any Indo-European language can be traced, four groups of people lived around the Black and Caspian Seas. Eastern Hunter-Gatherers (EHG) lived in the forests and steppes of the Volga and Urals. Farmers and hunter-gatherers rich in Caucasus ancestry lived south of the Caucasus. Farmers descended from Anatolian migrants had settled the Balkans, and around 4800 BCE the Cucuteni-Trypillia farmers pushed east across the Carpathians towards the Dnipro. Between them, foragers along the Dnipro kept a hunter-gatherer way of life. The later speakers of Indo-European languages would come from mixtures of these groups." },
+    "evidence": [
+      {
+        "text": { "en": "Yamnaya ancestry has two broad parts: a northern one from Eastern Hunter-Gatherers of far eastern Europe, and a southern, West Asian one related to Caucasus Hunter-Gatherers and Neolithic people of the Zagros and South Caucasus." },
+        "sources": ["R1", "R5"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Neolithic hunter-gatherers of the Dnipro valley kept their EHG/WHG-based hunter-gatherer ancestry." },
+        "sources": ["R2"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Around 4800 BCE, Cucuteni-Trypillia farming groups spread east across the Carpathians to the Dnipro valley. Their ancestry was mainly that of early European farmers, mixed with some western hunter-gatherer ancestry." },
+        "sources": ["R2"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Where and how the northern and southern ancestries first came together was unclear until large Eneolithic samples from the steppe were sequenced (next phase)." },
+        "sources": ["R1"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Nothing is known about the languages these populations spoke. Ancient DNA tracks ancestry, not language." },
+        "sources": ["R1"],
+        "confidence": "high"
+      }
+    ],
+    "camera": [{ "lat": 46, "lng": 38, "altitude": 2.4 }],
+    "lineage": "pre-pie",
+    "models": ["steppe-2025"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "clv-cline",
+    "order": 1,
+    "start": -4500,
+    "end": -4000,
+    "title": { "en": "The Caucasus–Lower Volga cline: Proto-Indo-Anatolian" },
+    "summary": { "en": "Ancient DNA from 435 individuals shows three Eneolithic genetic gradients (clines) on the steppe. The Caucasus–Lower Volga (CLV) cline, rich in Caucasus hunter-gatherer ancestry, ran from Caucasus Neolithic people in the south to Berezhnovka on the Lower Volga in the north. Gene flow in both directions produced in-between populations such as those at Remontnoye and the later Maikop people. Up the Volga, CLV people mixed with Eastern Hunter-Gatherers, giving the very varied population buried at Khvalynsk. CLV people are the best current candidates for the last common speakers of Proto-Indo-Anatolian, the ancestor of both the Anatolian and the other Indo-European languages." },
+    "evidence": [
+      {
+        "text": { "en": "A Caucasus–Lower Volga (CLV) cline ran between a Caucasus Neolithic southern end and a northern end at Berezhnovka on the Lower Volga. Gene flow in both directions created intermediate groups such as Remontnoye and the north Caucasus Maikop people." },
+        "sources": ["R1"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Along the Volga, CLV people mixed with upriver Eastern Hunter-Gatherers. This formed a 'Volga cline' with very varied individuals at Khvalynsk (4500–4350 BCE) and earlier mixing at Ekaterinovka (5050–4450 BCE)." },
+        "sources": ["R1"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "CLV people contributed about four-fifths of Yamnaya ancestry." },
+        "sources": ["R1"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "CLV people also contributed at least a tenth of the ancestry of Bronze Age central Anatolians, where Hittite was spoken." },
+        "sources": ["R1"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Because CLV ancestry links the Yamnaya with Hittite-speaking Anatolia, the final unity of Proto-Indo-Anatolian is placed among CLV people between 4400 and 4000 BCE." },
+        "sources": ["R1"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "The language assignment is an inference: it rests on ancestry shared by the Yamnaya and by Bronze Age Anatolians, not on any direct evidence of speech." },
+        "sources": ["R1"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "The hybrid model instead places the root of the family immediately south of the Caucasus about 8100 years ago, with a branch reaching the steppe about 7000 years ago." },
+        "sources": ["R14"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 47.5, "lng": 45, "altitude": 1.5 }],
+    "lineage": "proto-indo-anatolian",
+    "models": ["steppe-2025"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "anatolian-split",
+    "order": 2,
+    "start": -4400,
+    "end": -1900,
+    "title": { "en": "The Anatolian branch splits off" },
+    "summary": { "en": "Anatolian languages such as Hittite, Luwian and Palaic form the earliest branch to split from the rest of the family. Bronze Age central Anatolians carry CLV-related ancestry, which probably came from the east through the Caucasus rather than through the Balkans. A burial at Balıklı in central Anatolia, dated 4443–4260 BCE, already shows steppe-related ancestry, so contacts reach back to the 5th millennium BCE. Separately, ancestry from eastern Anatolia and the South Caucasus built up gradually in central Anatolia between about 6000 and 3000 BCE. By around 1900 BCE, Hittite words and names appear in Old Assyrian merchant records at Kaneš (Kültepe), the oldest written evidence of any Indo-European language." },
+    "evidence": [
+      {
+        "text": { "en": "CLV people contributed at least a tenth of the ancestry of Bronze Age central Anatolians. This ancestry most likely arrived from the east." },
+        "sources": ["R1"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "An adolescent buried at Balıklı (4443–4260 BCE), with red ochre, stone and copper ornaments, had about 10–30 % ancestry from Pontic-Caspian steppe-related populations." },
+        "sources": ["R3"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "In Chalcolithic Anatolia, ancestry linked to eastern Anatolia and the South Caucasus increased gradually over about 3000 years, not through a single migration." },
+        "sources": ["R3"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "CLV-related ancestry first appears south of the Caucasus in the Chalcolithic population of Areni-1 in Armenia." },
+        "sources": ["R1"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Hittite words and personal names in the Old Assyrian merchant archives of Kaneš (Kültepe), from about 1900 BCE, are the earliest attested record of any Indo-European language." },
+        "sources": ["R25"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Route: through the Caucasus (supported by the 2025–2026 genetic studies) or around the western Black Sea through the Balkans (the earlier archaeological proposal)." },
+        "sources": ["R1", "R4"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "The Balıklı burial is a single individual. It shows contact with steppe-related populations but does not show that this person migrated or what language he spoke." },
+        "sources": ["R3"],
+        "confidence": "low"
+      },
+      {
+        "text": { "en": "Some scholars identify Anatolian personal names in texts from Ebla in Syria from the 25th century BCE, half a millennium before the Kaneš records." },
+        "sources": ["R1"],
+        "confidence": "low"
+      }
+    ],
+    "camera": [{ "lat": 42, "lng": 40, "altitude": 1.7 }],
+    "lineage": "anatolian",
+    "models": ["steppe-2025"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "dnipro-cline",
+    "order": 3,
+    "start": -4300,
+    "end": -3500,
+    "title": { "en": "The Dnipro cline and Serednii Stih: Yamnaya ancestors form" },
+    "summary": { "en": "CLV people did not only move south. Some moved west across the steppe and mixed with the hunter-gatherers of the Dnipro valley, forming the 'Dnipro cline' and the Serednii Stih groups of the Azov–Dnipro–Donets region. The direct ancestors of the Yamnaya formed among these groups around 4000 BCE. A separate wave of CLV migrants mixed instead with Trypillia farmers in the north-west Pontic region, forming the population of the later Usatove culture. A genetically Yamnaya individual from Mykhailivka on the lower Dnipro (3635–3383 BCE) links Serednii Stih with the Yamnaya." },
+    "evidence": [
+      {
+        "text": { "en": "The Dnipro cline formed as CLV people moved west and mixed with Ukraine Neolithic hunter-gatherers along the Dnipro and Don, giving rise to Serednii Stih groups." },
+        "sources": ["R1"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Yamnaya ancestors formed from Serednii Stih people around 4000 BCE and expanded in the Early Bronze Age." },
+        "sources": ["R1", "R2"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Serednii Stih probably formed in the Azov–Dnipro–Donets area in the first half of the 5th millennium BCE. An early individual from the Mariupol necropolis places it in the Azov steppe around 4700–4500 BCE." },
+        "sources": ["R2"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "A separate CLV wave bypassed the local foragers and mixed about equally with Trypillia farmers, forming the population of the Usatove culture (mixing dated about 4500 BCE)." },
+        "sources": ["R2"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "A genetically Yamnaya individual from Mykhailivka, Ukraine (3635–3383 BCE) fills the time gap between Serednii Stih and the Yamnaya at a site occupied without a break from the late Eneolithic into the Early Bronze Age." },
+        "sources": ["R2"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Words for cereals shared across Indo-European suggest that core Indo-European was spoken in contact with farmers, which would point to a Northwest Pontic homeland next to the Trypillia farmers." },
+        "sources": ["R13"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 48, "lng": 34, "altitude": 1.4 }],
+    "lineage": "core-pie",
+    "models": ["steppe-2025"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "yamnaya",
+    "order": 4,
+    "start": -3300,
+    "end": -2600,
+    "title": { "en": "The Yamnaya horizon: core Proto-Indo-European spreads" },
+    "summary": { "en": "Around 3300 BCE, the Yamnaya archaeological complex appeared across the steppes north of the Black and Caspian Seas: mobile herders with wagons who buried their dead under kurgan mounds. From a population of only a few thousand, Yamnaya numbers grew explosively. By 3000 BCE they had reached from Hungary in the west to Kazakhstan in the east. In the far east, the Afanasievo culture of the Altai is genetically almost identical to the Yamnaya. Yamnaya people and their descendants are the most widely accepted carriers of the core Indo-European languages into Europe and Asia." },
+    "evidence": [
+      {
+        "text": { "en": "The Yamnaya complex appeared around 3300 BCE and by 3000 BCE reached its greatest extent, from Hungary to Kazakhstan." },
+        "sources": ["R1"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Yamnaya ancestry is about four-fifths CLV. The population formed around 4000 BCE and grew explosively after 3750–3350 BCE." },
+        "sources": ["R1"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Afanasievo people of the Altai–Sayan region are genetically almost indistinguishable from the Yamnaya, which points to a long-distance migration to the east." },
+        "sources": ["R6"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Steppe ancestry arrived in central Europe after 3000 BCE: about three-quarters of the ancestry of Corded Ware people in Germany (about 2500 BCE) traces to a Yamnaya-like source." },
+        "sources": ["R5"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Modern domestic horses (the DOM2 lineage) spread across Eurasia only after about 2200 BCE, so this horse lineage cannot explain the Yamnaya expansion. What role earlier horses played is still debated." },
+        "sources": ["R9", "R10"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Whether the Afanasievo migration brought the ancestor of the Tocharian languages to Central Asia is unresolved. The earliest Tarim Basin people (about 2100–1700 BCE) had no steppe ancestry." },
+        "sources": ["R18", "R19", "R20"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 48, "lng": 45, "altitude": 2.3 }],
+    "lineage": "core-pie",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "afanasievo",
+    "order": 5,
+    "start": -3100,
+    "end": -2500,
+    "title": { "en": "Afanasievo: the steppe reaches the Altai" },
+    "summary": { "en": "Around 3000 BCE, people genetically almost identical to the Yamnaya appeared in the Altai Mountains and the Minusinsk Basin of southern Siberia: the Afanasievo culture. Early Bronze Age people in the Dzungarian Basin of northern Xinjiang also carried mostly Afanasievo ancestry. For decades the Afanasievo were seen as the ancestors of the Tocharian speakers, whose languages were written down in the Tarim Basin more than three thousand years later. Ancient DNA complicates that story. The earliest known Tarim Basin people, buried at Xiaohe, had no steppe ancestry at all." },
+    "evidence": [
+      {
+        "text": { "en": "Afanasievo people are genetically almost indistinguishable from the Yamnaya, which points to a long-distance migration to the east." },
+        "sources": ["R6"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Early Bronze Age individuals from the Dzungarian Basin (3000–2800 BCE) had mostly Afanasievo ancestry, plus a local contribution." },
+        "sources": ["R18"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "The earliest Tarim Basin individuals (2100–1700 BCE), including those buried at Xiaohe, had only local ancestry. Milk proteins in their dental calculus show they relied on dairy pastoralism." },
+        "sources": ["R18"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Later Bronze Age people of the western Tarim Basin descended mostly from pastoralists linked to the early Andronovo expansion, who then mixed with BMAC-related and local Tarim populations." },
+        "sources": ["R20"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Afanasievo migrants may have brought the ancestor of Tocharian to the Dzungarian Basin, but how and when Tocharian reached the Tarim Basin, where it was later written, remains unknown." },
+        "sources": ["R18", "R19"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 49, "lng": 80, "altitude": 2.0 }],
+    "lineage": "tocharian",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "corded-ware",
+    "order": 6,
+    "start": -2900,
+    "end": -2300,
+    "title": { "en": "Corded Ware: steppe ancestry reaches northern Europe" },
+    "summary": { "en": "From about 2900 BCE a new archaeological horizon spread from the Rhine to the Upper Volga: the Corded Ware culture, named after its cord-decorated pottery and known for single graves under mounds. Its people carried a large share of steppe ancestry mixed with ancestry from local farmers. Within about a thousand years, Yamnaya-related ancestry reached most of Europe. Corded Ware groups are often seen as a source of the northern and eastern Indo-European branches, but their genomes cannot tell us which languages they spoke." },
+    "evidence": [
+      {
+        "text": { "en": "About three-quarters of the ancestry of Corded Ware people in Germany (about 2500 BCE) traces to a Yamnaya-like source." },
+        "sources": ["R5"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Yamnaya-related ancestry spread across western Eurasia around 3000 BCE and reached most of Europe within about 1000 years. Before expanding into Europe, Yamnaya-related groups had mixed with people associated with the Globular Amphora culture." },
+        "sources": ["R23"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "In Bohemia, Corded Ware groups appeared by 2900 BCE. They were genetically diverse at first, did not get all their steppe ancestry from known Yamnaya groups, and took in women of diverse backgrounds." },
+        "sources": ["R24"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Y-chromosome diversity among Bohemian Corded Ware men dropped sharply around 2600 BCE." },
+        "sources": ["R24"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Sintashta and Andronovo people east of the Urals are genetically close to Corded Ware. This suggests a link to Indo-Iranian, but which European branches descend from Corded Ware speakers is debated." },
+        "sources": ["R6", "R8"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 53, "lng": 24, "altitude": 1.9 }],
+    "lineage": "core-pie",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "southern-arc",
+    "order": 7,
+    "start": -2700,
+    "end": -1200,
+    "title": { "en": "The Southern Arc: Greek and Armenian" },
+    "summary": { "en": "Yamnaya descendants also spread south: into the Balkans and, separately, across the Caucasus into Armenia, where they left many descendants in the male line. In the Aegean, the Mycenaeans of mainland Greece, the first Greek speakers known from writing, carried some northern ancestry that the Minoans of Crete lacked. Anatolia, home of the earlier-split Anatolian branch, was barely affected by these later migrations." },
+    "evidence": [
+      {
+        "text": { "en": "Yamnaya pastoralists spread south into the Balkans and across the Caucasus into Armenia, where they left numerous descendants in the male line." },
+        "sources": ["R11"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Minoans and Mycenaeans both had at least three-quarters of their ancestry from the first Neolithic farmers of western Anatolia and the Aegean. Only the Mycenaeans also had ancestry ultimately related to eastern European hunter-gatherers, which came through a population related to either the steppe or Armenia." },
+        "sources": ["R12"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Anatolia was transformed by gene flow within West Asia, and the later Yamnaya migrations had a negligible impact there." },
+        "sources": ["R11"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Whether the Mycenaeans' northern ancestry came through the Balkans or through Armenia cannot yet be decided." },
+        "sources": ["R12"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "In 2022 this research group placed the Indo-Anatolian homeland in West Asia. Its 2025 study moved it to the Caucasus–Lower Volga cline north of the Caucasus." },
+        "sources": ["R11", "R1"],
+        "confidence": "medium"
+      }
+    ],
+    "camera": [{ "lat": 40, "lng": 33, "altitude": 1.9 }],
+    "lineage": "greek-armenian",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "bell-beaker",
+    "order": 8,
+    "start": -2500,
+    "end": -1800,
+    "title": { "en": "Bell Beakers: steppe ancestry reaches the Atlantic" },
+    "summary": { "en": "Bell Beaker pottery spread across western and central Europe between about 2750 and 2500 BCE. Beaker users in Iberia and in central Europe were largely unrelated, so in those regions the style spread at least partly as an idea. From the continent, however, Beaker-associated migrants carried steppe ancestry to Britain (their closest relatives are Beaker people from the Netherlands), where they replaced about 90 % of the gene pool within a few centuries. More broadly, steppe ancestry arrived with Beaker groups across the regions where Celtic and related languages were later spoken." },
+    "evidence": [
+      {
+        "text": { "en": "Bell Beaker pottery became widespread between about 2750 and 2500 BCE and disappeared between 2200 and 1800 BCE." },
+        "sources": ["R7"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Beaker-associated individuals in Iberia and central Europe show little genetic affinity, so migration was not the main way the style spread between these regions." },
+        "sources": ["R7"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "In Britain the Beaker complex brought high levels of steppe ancestry and replaced about 90 % of the gene pool within a few hundred years." },
+        "sources": ["R7"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "After about 2450 BCE, steppe ancestry arrived with Bell Beaker groups across the region where Celtic and related languages were later spoken." },
+        "sources": ["R17"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "In Bohemia, Bell Beaker men's Y-chromosome lineages were completely replaced around 2400 BCE, along with an increase in Neolithic-like ancestry." },
+        "sources": ["R24"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Whether Beaker-associated migrants already spoke a language ancestral to Celtic ('Celtic from the West') or Celtic arrived later from central Europe is disputed." },
+        "sources": ["R17"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 48, "lng": 3, "altitude": 1.9 }],
+    "lineage": "italo-celtic",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "sintashta-andronovo",
+    "order": 9,
+    "start": -2200,
+    "end": -1400,
+    "title": { "en": "Sintashta and Andronovo: horses, chariots and Indo-Iranian" },
+    "summary": { "en": "Around 2200 BCE, herders of the Lower Volga–Don steppe began breeding horses under close reproductive control; this is the origin of the modern domestic horse. Soon after, the Sintashta culture of the southern Urals built fortified settlements and buried the earliest spoke-wheeled chariots. Its people were genetically close to the Corded Ware groups further west. Sintashta's successors, the Andronovo horizon, spread across the Kazakh steppe. In Asia, horses, chariots and Indo-Iranian languages appear to have spread together." },
+    "evidence": [
+      {
+        "text": { "en": "Modern domestic horses originate on the western Eurasian steppe, especially the lower Volga–Don region. From about 2000 BCE they expanded across Eurasia together with equestrian material culture, including Sintashta spoke-wheeled chariots." },
+        "sources": ["R9"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Reproductive control of the modern domestic horse lineage began around 2200 BCE, after a severe domestication bottleneck that started no earlier than about 2700 BCE." },
+        "sources": ["R10"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Sintashta and Andronovo people are genetically close to Corded Ware people, which points to population movement from the west." },
+        "sources": ["R6", "R8"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "The steppe ancestry later found in South Asia has the same profile as Middle–Late Bronze Age steppe people of this horizon." },
+        "sources": ["R8"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "In Europe the Yamnaya expansion came before horse-based mobility. In Asia, by contrast, Indo-Iranian languages, chariots and horses appear to have spread together." },
+        "sources": ["R9", "R10"],
+        "confidence": "medium"
+      }
+    ],
+    "camera": [{ "lat": 50, "lng": 64, "altitude": 2.0 }],
+    "lineage": "indo-iranian",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "germanic",
+    "order": 10,
+    "start": -2050,
+    "end": 500,
+    "title": { "en": "Germanic: a later arrival in Scandinavia" },
+    "summary": { "en": "It has long been assumed that the ancestor of Germanic reached Scandinavia with the first steppe-descended Corded Ware groups. A 2026 genomic study instead found a previously unrecognised population that entered Sweden, probably from across the Baltic, by about 2050 BCE. It had spread across Scandinavia by about 1550 BCE. This population is a candidate for bringing Germanic about 800 years later than traditionally thought. In the first centuries CE, people of Scandinavian descent moved south into Germany, Poland and the Netherlands. In the Migration Period, related groups included the Anglo-Saxons in Britain and the Langobards in Italy, while a movement back into Denmark coincided with the rise of Old Norse." },
+    "evidence": [
+      {
+        "text": { "en": "A population entered Sweden, probably from the Baltic region, by about 2050 BCE (4000 years before present) and was widespread throughout Scandinavia by about 1550 BCE." },
+        "sources": ["R16"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "This population is a possible vector for introducing Germanic to Scandinavia, about 800 years later than traditionally assumed." },
+        "sources": ["R16"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "By about 300 CE, people migrated south from southern Scandinavia into areas presumed to be Celtic-speaking, including present-day Germany, Poland and the Netherlands." },
+        "sources": ["R16"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "During the Migration Period (about 375–575 CE) this ancestry appears among the Anglo-Saxons in Britain and the Langobards in southern Europe. At the same time, a large back-migration into Denmark and southern Sweden coincides with the emergence of Old Norse." },
+        "sources": ["R16"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "The traditional view has the ancestor of Germanic arriving with the first steppe-descended migrants around 2800 BCE, followed by millennia of continuity." },
+        "sources": ["R16"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 58, "lng": 14, "altitude": 1.6 }],
+    "lineage": "germanic",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "indo-iranian-south",
+    "order": 11,
+    "start": -1800,
+    "end": -1000,
+    "title": { "en": "Indo-Iranian: into South Asia" },
+    "summary": { "en": "Steppe pastoralists descended from the Sintashta–Andronovo world moved south through Central Asia from about 2000 BCE. After the Indus Valley Civilisation declined, its people mixed with these newcomers to form one of the two main ancestral populations of South Asia. The earliest records of Indo-Aryan come from far apart. A treaty with the Mitanni kingdom of northern Syria, from about 1350 BCE and kept in the Hittite archives at Hattusa, invokes Indic gods. In South Asia, the Rigveda was composed in an early form of Sanskrit around 1500–1200 BCE and handed down orally." },
+    "evidence": [
+      {
+        "text": { "en": "Steppe pastoralists began spreading south through Central Asia about 4000 years ago and mixed with people descended from the Indus Valley Civilisation, forming one of the two main ancestral populations of South Asia." },
+        "sources": ["R8"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Steppe ancestry in South Asia matches that of Bronze Age Eastern Europe, which tracks a movement that probably also spread the features shared by Indo-Iranian and Balto-Slavic." },
+        "sources": ["R8"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "A treaty of the Mitanni kingdom (about 1350 BCE) invokes the Indic gods Mitra, Varuna, Indra and the Nāsatyas, and Mitanni horse-training texts use Indo-Aryan terms." },
+        "sources": ["R4", "R26"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "The Rigveda, the oldest Indo-Aryan text, was composed around 1500–1200 BCE and transmitted orally for centuries before being written down." },
+        "sources": ["R26"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Steppe ancestry is a plausible vehicle for Indo-Aryan in South Asia, but this is an inference: the genomes do not record which languages were spoken." },
+        "sources": ["R8"],
+        "confidence": "medium"
+      }
+    ],
+    "camera": [{ "lat": 34, "lng": 66, "altitude": 2.0 }],
+    "lineage": "indo-iranian",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "celtic-italic",
+    "order": 12,
+    "start": -1300,
+    "end": -450,
+    "title": { "en": "Celtic and Italic: Bronze Age movements in the west" },
+    "summary": { "en": "Three population movements bear on where Celtic came from. Steppe ancestry arrived with Bell Beaker groups after about 2450 BCE. Between about 1850 and 1250 BCE, people from south-western Europe moved into Britain, as the 'Celtic from the West' model would predict. Then, between about 1250 and 850 BCE, ancestry linked to the Late Bronze Age Knovíz–Urnfield populations of eastern central Europe spread west into France, the British Isles, north-eastern Iberia and Italy, and later appears in Hallstatt and La Tène contexts. A 2026 study judges this last movement the simplest explanation for the spread of Celtic. In Iron Age Italy, Italic-speaking peoples and their neighbours were genetically similar." },
+    "evidence": [
+      {
+        "text": { "en": "Between about 1850 and 1250 BCE, people moved from south-western Europe into Britain, consistent with scenarios in which Celtic formed along the Atlantic coast." },
+        "sources": ["R17"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Between about 1250 and 850 BCE, ancestry linked to Knovíz–Urnfield populations expanded west from eastern central Europe into France, the British Isles, north-eastern Iberia and Italy, and was later associated with Hallstatt and La Tène contexts." },
+        "sources": ["R17"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Of the three movements, the expansion from eastern central Europe is the most parsimonious explanation for the spread of Celtic." },
+        "sources": ["R17"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Over several centuries up to 1000–875 BCE, migrants most similar to ancient people of France arrived in southern Britain. They contributed about half the ancestry of Iron Age England and Wales, a plausible vector for early Celtic." },
+        "sources": ["R22"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "The Iron Age Picenes of the Adriatic coast show no major genetic differences from other central Italian populations of their time, which suggests a shared genetic history." },
+        "sources": ["R21"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Celtic from the West (Atlantic Bronze Age) versus Celtic from central Europe (Urnfield and Hallstatt): all three movements resemble proposed models, and language shifts need not track genetic change." },
+        "sources": ["R17"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "How Italic languages entered Italy is unresolved. Ancient DNA from Bronze Age Italy is still sparse." },
+        "sources": ["R17", "R21"],
+        "confidence": "low"
+      }
+    ],
+    "camera": [{ "lat": 47, "lng": 6, "altitude": 1.8 }],
+    "lineage": "italo-celtic",
+    "models": ["steppe-2025", "hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "attestation",
+    "order": 13,
+    "start": -600,
+    "end": 800,
+    "title": { "en": "Into history: the branches in writing" },
+    "summary": { "en": "Writing reached Indo-European speakers at very different times. Hittite names appear in Assyrian merchant records at Kaneš around 1900 BCE, Mycenaean Greek on Linear B tablets around 1400 BCE, and Indic gods in a Mitanni treaty around 1350 BCE. In the 6th century BCE, Old Persian, Latin and early Celtic inscriptions appear. Germanic runes follow in the 2nd century CE, Gothic and Armenian in the 4th and 5th centuries, and Tocharian Buddhist texts in the Tarim Basin from about 500 CE. Slavic, Baltic and Albanian were first written down only after 800 CE." },
+    "evidence": [
+      {
+        "text": { "en": "Hittite words and names at Kaneš (about 1900 BCE) are the earliest attested record of any Indo-European language." },
+        "sources": ["R25"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Mycenaean Greek is written in the Linear B script on clay tablets from about 1400 BCE." },
+        "sources": ["R26"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Old Persian royal inscriptions begin with Darius I around 520 BCE, most famously at Behistun." },
+        "sources": ["R26"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "The earliest Latin inscriptions date to the 6th century BCE (a disputed brooch from Praeneste may be from the 7th), and the Celtic Lepontic inscriptions of northern Italy begin in the 6th century BCE." },
+        "sources": ["R26"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "Germanic runic inscriptions begin in the 2nd century CE. The Gothic Bible translation by Wulfila dates to the 4th century, and the Armenian alphabet was created around 405 CE." },
+        "sources": ["R26"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "Tocharian is recorded in Buddhist texts from the Tarim Basin dating to about 500–1000 CE." },
+        "sources": ["R18"],
+        "confidence": "high"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Writing captures only what scribes recorded. Every branch was spoken long before its first texts, and dates for orally composed works such as the Rigveda and the Avestan Gathas are estimates." },
+        "sources": ["R26"],
+        "confidence": "medium"
+      }
+    ],
+    "camera": [{ "lat": 42, "lng": 45, "altitude": 3.0 }],
+    "lineage": "core-pie",
+    "models": ["steppe-2025", "hybrid-2023", "anatolian-farming"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "hybrid-homeland",
+    "order": 20,
+    "start": -6200,
+    "end": -5000,
+    "title": { "en": "Hybrid model: a homeland south of the Caucasus" },
+    "summary": { "en": "A 2023 study rebuilt the Indo-European family tree from a new, consistently coded database of core vocabulary from 161 languages, using a Bayesian method that lets ancient languages be direct ancestors. It dates the root of the family to about 8100 years ago, too early for the steppe model. Its authors propose a hybrid: a first homeland immediately south of the Caucasus, with one branch moving north onto the steppe and later spreading across Europe. This view is contested by the 2025 genetic studies." },
+    "evidence": [
+      {
+        "text": { "en": "With a new, consistently coded vocabulary database, the analysis gives a root age of about 8120 years before present (about 6200 BCE) for the family." },
+        "sources": ["R14"],
+        "confidence": "medium"
+      },
+      {
+        "text": { "en": "This date is not consistent with the steppe hypothesis but allows an initial homeland south of the Caucasus, with a later branch northward onto the steppe and then across Europe." },
+        "sources": ["R14"],
+        "confidence": "contested"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Ancient-DNA studies place the last common speakers of Proto-Indo-Anatolian among people of the Caucasus–Lower Volga cline north of the Caucasus, 4400–4000 BCE, much later and further north." },
+        "sources": ["R1"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "Dates from language trees rest on assumptions about how fast vocabulary changes, and both studies report wide uncertainty ranges (7,116–10,410 years ago for the 2012 root)." },
+        "sources": ["R14", "R15"],
+        "confidence": "medium"
+      }
+    ],
+    "camera": [{ "lat": 41, "lng": 44, "altitude": 1.8 }],
+    "lineage": "proto-indo-anatolian",
+    "models": ["hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "hybrid-dispersals",
+    "order": 21,
+    "start": -5000,
+    "end": -3300,
+    "title": { "en": "Hybrid model: branches spread from the Caucasus" },
+    "summary": { "en": "In the hybrid model, one migration from the homeland south of the Caucasus reached the Pontic-Caspian and forest steppe around 7000 years ago (about 5000 BCE). From there, much later migrations carried languages into Europe around 5000 years ago, matching the steppe migrations seen in ancient DNA. Its authors suggest that other early branches may have spread directly from the southern homeland, not through the steppe. The routes shown here are schematic." },
+    "evidence": [
+      {
+        "text": { "en": "One migration reached the Pontic-Caspian and forest steppe around 7000 years ago, and subsequent migrations from there spread into parts of Europe around 5000 years ago." },
+        "sources": ["R14"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "The authors reconcile this scenario with ancient DNA from the steppe and from the northern Fertile Crescent." },
+        "sources": ["R14"],
+        "confidence": "medium"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "The 2025 genetic studies find the Yamnaya formed on the steppe from Serednii Stih people around 4000 BCE, with about four-fifths of their ancestry from the Caucasus–Lower Volga cline, a source north rather than south of the Caucasus." },
+        "sources": ["R1", "R2"],
+        "confidence": "contested"
+      }
+    ],
+    "camera": [{ "lat": 43, "lng": 44, "altitude": 2.4 }],
+    "lineage": "core-pie",
+    "models": ["hybrid-2023"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "farming-origin",
+    "order": 30,
+    "start": -7500,
+    "end": -6500,
+    "title": { "en": "Anatolian model: Indo-European with the first farmers" },
+    "summary": { "en": "The Anatolian or farming hypothesis, proposed by Colin Renfrew, links Indo-European to the spread of agriculture out of Anatolia. A 2012 Bayesian phylogeographic study of basic vocabulary from 103 ancient and modern languages found that both the timing and the root location of the family's tree fit an agricultural expansion from Anatolia beginning 8000–9500 years ago. Later linguistic and ancient-DNA work has largely moved away from this model." },
+    "evidence": [
+      {
+        "text": { "en": "A Bayesian phylogeographic analysis of 103 ancient and contemporary Indo-European languages found decisive support for an Anatolian over a steppe origin." },
+        "sources": ["R15"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "In that analysis, both the timing and the root location of the trees fit an agricultural expansion from Anatolia beginning 8000 to 9500 years ago." },
+        "sources": ["R15"],
+        "confidence": "contested"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "A 2023 analysis of a new, consistently coded vocabulary database dated the root to about 8120 years ago. Combining this with ancient DNA, its authors proposed a homeland south of the Caucasus instead." },
+        "sources": ["R14"],
+        "confidence": "contested"
+      },
+      {
+        "text": { "en": "Ancient DNA shows a massive migration from the steppe into Europe beginning around 3000 BCE. Haak and colleagues identify it as a source for at least some Indo-European languages of Europe." },
+        "sources": ["R5", "R23"],
+        "confidence": "high"
+      }
+    ],
+    "camera": [{ "lat": 38.5, "lng": 33, "altitude": 1.8 }],
+    "lineage": "proto-indo-anatolian",
+    "models": ["anatolian-farming"],
+    "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "farming-spread",
+    "order": 31,
+    "start": -6500,
+    "end": -4500,
+    "title": { "en": "Anatolian model: farming spreads into Europe" },
+    "summary": { "en": "Farming did spread from Anatolia into Europe, and with people: across much of Europe the newcomers almost completely replaced the local hunter-gatherers. The Anatolian model holds that they also brought Indo-European languages. Ancient DNA confirms the migration but cannot show which language the farmers spoke. Their descendants were themselves heavily transformed by migrations from the steppe two to three thousand years later." },
+    "evidence": [
+      {
+        "text": { "en": "West of a 'great divide' running from the Black Sea to the Baltic, the arrival of farming brought large ancestry shifts, including near-total replacement of hunter-gatherers in many areas. East of it, there were no substantial shifts in the same period." },
+        "sources": ["R23"],
+        "confidence": "high"
+      },
+      {
+        "text": { "en": "In the Anatolian model, Indo-European languages spread together with this farming expansion." },
+        "sources": ["R15"],
+        "confidence": "contested"
+      }
+    ],
+    "debates": [
+      {
+        "text": { "en": "Around 3000 BCE, Yamnaya-related ancestry spread across Europe in a second major turnover that reached most regions within 1000 years. Under the steppe model, this is when most European branches arrived." },
+        "sources": ["R23", "R5"],
+        "confidence": "high"
+      }
+    ],
+    "camera": [{ "lat": 45, "lng": 18, "altitude": 2.4 }],
+    "lineage": "core-pie",
+    "models": ["anatolian-farming"],
+    "lastUpdated": "2026-12-05"
+  }
+]

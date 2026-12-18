@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#04070f" />
+    <link rel="icon" href="data:," />
+    <title>Journey of the Proto-Indo-Europeans</title>
+    <meta name="description" content="Interactive 3D globe of the Proto-Indo-European expansion, based on current ancient-DNA, archaeological and linguistic research." />
+  </head>
+  <body>
+    <div id="app">
+      <div id="globe" role="region"></div>
+      <div id="topbar">
+        <header id="brand"></header>
+        <div id="controls"></div>
+      </div>
+      <div id="chapter" aria-hidden="true"></div>
+      <aside id="side">
+        <div class="side-tabs"></div>
+        <section id="phase-card" class="side-panel" aria-live="polite"></section>
+        <section id="languages" class="side-panel" hidden></section>
+        <section id="sources" class="side-panel" hidden></section>
+        <section id="about" class="side-panel" hidden></section>
+      </aside>
+      <section id="story" aria-live="polite" hidden></section>
+      <section id="detail" aria-live="polite" hidden></section>
+      <dialog id="text-view" class="text-view"></dialog>
+      <dialog id="intro" class="intro" aria-labelledby="intro-title"></dialog>
+      <footer id="timeline"></footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

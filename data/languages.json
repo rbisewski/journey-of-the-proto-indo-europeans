@@ -1,0 +1,63 @@
+[
+  { "id": "proto-indo-anatolian", "name": { "en": "Proto-Indo-Anatolian" }, "lineage": "proto-indo-anatolian", "phaseIds": ["clv-cline", "hybrid-homeland", "farming-origin"] },
+  { "id": "anatolian", "name": { "en": "Anatolian" }, "parent": "proto-indo-anatolian", "lineage": "anatolian", "phaseIds": ["anatolian-split", "hybrid-dispersals"] },
+  {
+    "id": "hittite", "name": { "en": "Hittite" }, "parent": "anatolian", "lineage": "anatolian", "phaseIds": [],
+    "firstAttested": { "year": -1900, "siteId": "kultepe-kanes", "text": { "en": "Names and words in Old Assyrian merchant records at Kaneš" }, "sources": ["R25"] }
+  },
+  { "id": "luwian", "name": { "en": "Luwian" }, "parent": "anatolian", "lineage": "anatolian", "phaseIds": [] },
+  { "id": "proto-indo-european", "name": { "en": "Proto-Indo-European (core)" }, "parent": "proto-indo-anatolian", "lineage": "core-pie", "phaseIds": ["dnipro-cline", "yamnaya", "hybrid-dispersals", "farming-spread"] },
+  {
+    "id": "tocharian", "name": { "en": "Tocharian" }, "parent": "proto-indo-european", "lineage": "tocharian", "phaseIds": ["afanasievo"],
+    "firstAttested": { "year": 500, "siteId": "kucha", "text": { "en": "Buddhist manuscripts from the Tarim Basin" }, "sources": ["R18"] }
+  },
+  {
+    "id": "greek", "name": { "en": "Greek" }, "parent": "proto-indo-european", "lineage": "greek-armenian", "phaseIds": ["southern-arc"],
+    "firstAttested": { "year": -1400, "siteId": "knossos", "text": { "en": "Mycenaean Greek in Linear B" }, "sources": ["R26"] }
+  },
+  {
+    "id": "armenian", "name": { "en": "Armenian" }, "parent": "proto-indo-european", "lineage": "greek-armenian", "phaseIds": ["southern-arc"],
+    "firstAttested": { "year": 405, "siteId": "vagharshapat", "text": { "en": "Armenian alphabet and early literature" }, "sources": ["R26"] }
+  },
+  {
+    "id": "albanian", "name": { "en": "Albanian" }, "parent": "proto-indo-european", "lineage": "core-pie", "phaseIds": [],
+    "firstAttested": { "year": 1462, "text": { "en": "First recorded sentence (a baptismal formula)" }, "sources": ["R26"] }
+  },
+  { "id": "italic", "name": { "en": "Italic" }, "parent": "proto-indo-european", "lineage": "italo-celtic", "phaseIds": ["celtic-italic"] },
+  {
+    "id": "latin", "name": { "en": "Latin" }, "parent": "italic", "lineage": "italo-celtic", "phaseIds": [],
+    "firstAttested": { "year": -600, "siteId": "rome-latin", "text": { "en": "Early inscriptions from Rome and Latium" }, "sources": ["R26"] }
+  },
+  { "id": "celtic", "name": { "en": "Celtic" }, "parent": "proto-indo-european", "lineage": "italo-celtic", "phaseIds": ["bell-beaker", "celtic-italic"] },
+  {
+    "id": "lepontic", "name": { "en": "Lepontic" }, "parent": "celtic", "lineage": "italo-celtic", "phaseIds": [],
+    "firstAttested": { "year": -600, "siteId": "lepontic", "text": { "en": "Inscriptions around the northern Italian lakes" }, "sources": ["R26"] }
+  },
+  { "id": "germanic", "name": { "en": "Germanic" }, "parent": "proto-indo-european", "lineage": "germanic", "phaseIds": ["germanic"] },
+  {
+    "id": "proto-norse", "name": { "en": "Early runic (Proto-Norse)" }, "parent": "germanic", "lineage": "germanic", "phaseIds": [],
+    "firstAttested": { "year": 150, "siteId": "vimose", "text": { "en": "Runic inscriptions in southern Scandinavia" }, "sources": ["R26"] }
+  },
+  {
+    "id": "gothic", "name": { "en": "Gothic" }, "parent": "germanic", "lineage": "germanic", "phaseIds": [],
+    "firstAttested": { "year": 350, "siteId": "gothic-bible", "text": { "en": "Wulfila's Bible translation" }, "sources": ["R26"] }
+  },
+  { "id": "balto-slavic", "name": { "en": "Balto-Slavic" }, "parent": "proto-indo-european", "lineage": "balto-slavic", "phaseIds": ["corded-ware"] },
+  {
+    "id": "slavic", "name": { "en": "Slavic" }, "parent": "balto-slavic", "lineage": "balto-slavic", "phaseIds": [],
+    "firstAttested": { "year": 863, "text": { "en": "Old Church Slavonic, from the Cyrillo-Methodian mission of the 860s" }, "sources": ["R26"] }
+  },
+  {
+    "id": "baltic", "name": { "en": "Baltic" }, "parent": "balto-slavic", "lineage": "balto-slavic", "phaseIds": [],
+    "firstAttested": { "year": 1350, "text": { "en": "Old Prussian, from the 14th century" }, "sources": ["R26"] }
+  },
+  { "id": "indo-iranian", "name": { "en": "Indo-Iranian" }, "parent": "proto-indo-european", "lineage": "indo-iranian", "phaseIds": ["sintashta-andronovo"] },
+  {
+    "id": "indo-aryan", "name": { "en": "Indo-Aryan" }, "parent": "indo-iranian", "lineage": "indo-iranian", "phaseIds": ["indo-iranian-south"],
+    "firstAttested": { "year": -1350, "siteId": "hattusa-mitanni", "text": { "en": "Indic gods and terms in Mitanni records" }, "sources": ["R4", "R26"] }
+  },
+  {
+    "id": "iranian", "name": { "en": "Iranian" }, "parent": "indo-iranian", "lineage": "indo-iranian", "phaseIds": [],
+    "firstAttested": { "year": -520, "siteId": "behistun", "text": { "en": "Old Persian inscriptions (Avestan is older but was transmitted orally)" }, "sources": ["R26"] }
+  }
+]

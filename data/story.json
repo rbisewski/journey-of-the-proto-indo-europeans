@@ -1,0 +1,100 @@
+{
+  "model": "steppe-2025",
+  "steps": [
+    {
+      "phaseId": "substrates",
+      "t": -5000,
+      "narration": { "en": "Before any Indo-European language can be traced, four groups of people meet around the Black and Caspian Seas: eastern hunter-gatherers, farmers rich in Caucasus ancestry, Balkan farmers of Anatolian descent, and foragers of the Dnipro valley." },
+      "highlight": { "cultures": ["ehg-foragers", "caucasus-neolithic", "balkan-farmers", "ukraine-neolithic-hg"] }
+    },
+    {
+      "phaseId": "clv-cline",
+      "t": -4450,
+      "narration": { "en": "Between the Caucasus and the Lower Volga a genetic cline takes shape. Its people are the best current candidates for the last speakers of Proto-Indo-Anatolian, the ancestor of the whole family." },
+      "highlight": { "cultures": ["clv-cline", "volga-cline"], "sites": ["berezhnovka-2", "khvalynsk", "ekaterinovka"] }
+    },
+    {
+      "phaseId": "anatolian-split",
+      "t": -4350,
+      "narration": { "en": "Ancestry from this cline also moves south, probably through the Caucasus. The Anatolian branch, later Hittite, splits off; a burial at Balıklı shows steppe contact by the mid-5th millennium BCE." },
+      "highlight": { "migrations": ["clv-anatolia-east", "balkan-route-anatolia"], "sites": ["balikli", "areni-1"] }
+    },
+    {
+      "phaseId": "dnipro-cline",
+      "t": -4300,
+      "until": -3700,
+      "narration": { "en": "Other groups move west and mix with the foragers of the Dnipro valley. Among these Serednii Stih people, the ancestors of the Yamnaya form around 4000 BCE." },
+      "highlight": { "cultures": ["serednii-stih", "usatove"], "migrations": ["clv-west-dnipro", "clv-to-usatove"], "sites": ["mariupol", "igren", "mykhailivka"] }
+    },
+    {
+      "phaseId": "yamnaya",
+      "t": -3300,
+      "until": -3110,
+      "narration": { "en": "From about 3300 BCE the Yamnaya horizon spreads across the steppe. Within three centuries it reaches from Hungary to Kazakhstan." },
+      "highlight": { "cultures": ["yamnaya"], "migrations": ["yamnaya-west-danube"], "sites": ["samara-yamnaya", "hungary-yamnaya"] }
+    },
+    {
+      "phaseId": "afanasievo",
+      "t": -3050,
+      "until": -2910,
+      "narration": { "en": "Far to the east, the Afanasievo people of the Altai are genetically almost identical to the Yamnaya. Whether they carried the ancestor of Tocharian is still unresolved." },
+      "highlight": { "cultures": ["afanasievo"], "migrations": ["yamnaya-east-afanasievo", "afanasievo-dzungaria"], "sites": ["dzungaria-eba", "xiaohe"] }
+    },
+    {
+      "phaseId": "corded-ware",
+      "t": -2900,
+      "until": -2710,
+      "narration": { "en": "Corded Ware groups carry steppe ancestry into northern and central Europe; about three-quarters of the ancestry of Corded Ware people in Germany is Yamnaya-like." },
+      "highlight": { "cultures": ["corded-ware"], "migrations": ["steppe-to-corded-ware", "corded-ware-scandinavia"], "sites": ["bohemia-corded-ware"] }
+    },
+    {
+      "phaseId": "southern-arc",
+      "t": -2550,
+      "narration": { "en": "Yamnaya descendants also move south: into the Balkans and across the Caucasus into Armenia. The Mycenaean Greeks later carry some of this northern ancestry." },
+      "highlight": { "migrations": ["yamnaya-to-greece", "yamnaya-to-armenia"] }
+    },
+    {
+      "phaseId": "bell-beaker",
+      "t": -2480,
+      "until": -2210,
+      "narration": { "en": "Bell Beaker pottery spreads across the west. In Britain, Beaker-associated migrants replace about 90 % of the gene pool within a few centuries." },
+      "highlight": { "cultures": ["bell-beaker"], "migrations": ["beaker-to-britain"], "sites": ["britain-beaker"] }
+    },
+    {
+      "phaseId": "sintashta-andronovo",
+      "t": -2100,
+      "narration": { "en": "Around 2200 BCE the modern domestic horse emerges on the Volga–Don steppe. The Sintashta culture of the southern Urals builds the earliest spoke-wheeled chariots." },
+      "highlight": { "cultures": ["sintashta"], "migrations": ["corded-ware-to-sintashta"], "sites": ["sintashta-site"] }
+    },
+    {
+      "phaseId": "germanic",
+      "t": -2050,
+      "until": -1810,
+      "narration": { "en": "A population new to Scandinavia enters Sweden from across the Baltic by about 2050 BCE. It is a candidate for bringing Germanic, about 800 years later than long assumed." },
+      "highlight": { "cultures": ["eastern-scandinavian-ba"], "migrations": ["baltic-to-sweden", "corded-ware-scandinavia"] }
+    },
+    {
+      "phaseId": "indo-iranian-south",
+      "t": -1800,
+      "until": -1310,
+      "narration": { "en": "Steppe pastoralists move south through Central Asia and mix with descendants of the Indus Valley Civilisation. Indic gods appear in a Mitanni treaty around 1350 BCE." },
+      "highlight": { "cultures": ["steppe-ancestry-south-asia", "andronovo"], "migrations": ["steppe-to-south-asia", "andronovo-east"], "sites": ["hattusa-mitanni", "swat"] }
+    },
+    {
+      "phaseId": "celtic-italic",
+      "t": -1300,
+      "until": -850,
+      "narration": { "en": "Late Bronze Age Knovíz–Urnfield ancestry spreads west into France, Britain, Iberia and Italy. A 2026 study finds this the simplest explanation for the spread of Celtic." },
+      "highlight": { "cultures": ["knoviz-urnfield", "hallstatt"], "migrations": ["urnfield-west", "urnfield-iberia", "urnfield-italy", "atlantic-to-britain"], "sites": ["knoviz", "picenum"] }
+    },
+    {
+      "phaseId": "attestation",
+      "t": -600,
+      "until": 600,
+      "narration": { "en": "Finally the branches enter writing: Old Persian, Latin and Celtic inscriptions, then runes, Gothic, Armenian and Tocharian." },
+      "highlight": {
+        "sites": ["behistun", "rome-latin", "lepontic", "vimose", "gothic-bible", "vagharshapat", "kucha"]
+      }
+    }
+  ]
+}
