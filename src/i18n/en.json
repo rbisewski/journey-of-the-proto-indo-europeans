@@ -19,7 +19,7 @@
   "timeline.label": "Year",
   "timeline.play": "Play",
   "timeline.pause": "Pause",
-  "timeline.speed": "Playback speed: {speed}× (100 years per second at 1×)",
+  "timeline.speed": "Playback speed: {speed}× (100 years per second at 1×, 20 from 600 BCE)",
   "timeline.phases": "Phases",
   "timeline.help": "←/→ ±100 years · Shift+←/→ previous/next phase · Space play/pause · L layers · M switch model",
   "phase.none": "No phase of the selected model covers this period.",

@@ -173,7 +173,7 @@ The colour palette follows the **lineage** (Anatolian, Tocharian, Italo-Celtic, 
 ### 5.3 Timeline
 - A horizontal scrubber from −6000 to +800 on a **piecewise-linear scale**: the 4500–1500 BCE section gets about 60 % of the width.
 - Phase bands are drawn above the scrubber. Clicking a band jumps to the phase. On narrow screens (≤ 800 px) a phase selector replaces the band rows: bands a few pixels high would fail WCAG 2.5.8 target size.
-- Play/pause with speeds 1×, 2× and 4× (1× = 100 years/s).
+- Play/pause with speeds 1×, 2× and 4× (1× = 100 years/s; from 600 BCE, where historical states appear, 20 years/s so state names can be read).
 - Dates display as "3300 BCE" / "500 CE". Optional toggle to "years BP".
 
 ### 5.4 Panels

@@ -1293,7 +1293,7 @@ a.cite:hover {
   box-shadow: 0 8px 22px -8px rgba(227, 185, 100, 0.8);
 }
 
-.story-buttons .story-next:hover {
+.story-buttons .story-next:hover:not(:disabled) {
   background: linear-gradient(180deg, #fff0c8, var(--gold-bright));
   transform: translateY(-1px);
 }

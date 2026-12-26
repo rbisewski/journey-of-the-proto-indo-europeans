@@ -33,10 +33,13 @@ const FLIGHT_MS = 2000;
 /** Total model crossfade (half out, half in), SPEC §4.3. */
 const CROSSFADE_MS = 600;
 const YEARS_PER_SECOND = 100;
+/** From the "Into history" window on, states change every few decades: play slower so labels stay readable. */
+const HISTORY_FROM: Year = -600;
+const HISTORY_YEARS_PER_SECOND = 20;
 const URL_DEBOUNCE_MS = 250;
 const STORY_STEP_KEY = 'pie.story.step';
 /** Historical states start with the "Into history" window; fetch a little before it is reached. */
-const POLITIES_FROM: Year = -600;
+const POLITIES_FROM: Year = HISTORY_FROM;
 const POLITIES_PREFETCH_YEARS = 300;
 /** Reveal the globe even if the texture never reports ready (e.g. a failed request). */
 const GLOBE_REVEAL_FALLBACK_MS = 4000;
@@ -149,7 +152,8 @@ async function main(): Promise<void> {
     const dt = lastFrame ? (now - lastFrame) / 1000 : 0;
     lastFrame = now;
     const limit = playUntil ?? view.scale.max;
-    const next = state.t + dt * YEARS_PER_SECOND * state.speed;
+    const rate = state.t >= HISTORY_FROM ? HISTORY_YEARS_PER_SECOND : YEARS_PER_SECOND;
+    const next = state.t + dt * rate * state.speed;
     if (next >= limit) {
       setTime(limit);
       stopPlayback();
